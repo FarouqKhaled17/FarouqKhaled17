@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Farouk%20Khaled&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Web%20and%20Mobile&descAlignY=58" width="100%" alt="Farouk Khaled, Full-Stack Developer, Web and Mobile">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Farouk%20Khaled&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Web%20and%20Mobile&descSize=26&descAlignY=62" width="100%" alt="Farouk Khaled, Full-Stack Developer, Web and Mobile">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;Spring+Boot+%7C+Ruby+on+Rails;React+Native+Mobile+Apps" alt="MERN, Spring Boot, Ruby on Rails">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&height=60&lines=MERN+Stack+Developer;Spring+Boot+%7C+Ruby+on+Rails;React+Native+Mobile+Apps" alt="MERN, Spring Boot, Ruby on Rails, React Native">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=FarouqKhaled17&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-### About Me
+## About Me
 
 - Based in Cairo, Egypt
 - Building software at [@USYTech](https://github.com/USYTech)
@@ -20,7 +20,7 @@
 - Experienced with the MERN stack
 - I care about clean, maintainable code and good performance
 
-### Tech Stack
+## Tech Stack
 
 **MERN Stack**<br>
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js">
@@ -34,11 +34,11 @@
 **DevOps & Languages**<br>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,github,c,cpp" alt="Docker, Kubernetes, GitHub Actions, Git, GitHub, C, C++">
 
-### Activity
+## Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=FarouqKhaled17&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph">
 
-### Contribution Graph
+## Contribution Graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarouqKhaled17/FarouqKhaled17/output/github-snake-dark.svg">
