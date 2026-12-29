@@ -14,25 +14,25 @@
 
 ## About Me
 
-- Based in Cairo, Egypt
-- Building software at [@USYTech](https://github.com/USYTech)
-- I work across backend, frontend and mobile
-- Experienced with the MERN stack
-- I care about clean, maintainable code and good performance
+### Based in Cairo, Egypt
+### Building software at [@USYTech](https://github.com/USYTech)
+### I work across backend, frontend and mobile
+### Experienced with the MERN stack
+### I care about clean, maintainable code and good performance
 
 ## Tech Stack
 
-**MERN Stack**<br>
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js">
+### MERN Stack
+<img height="60" src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js">
 
-**Frontend & Mobile**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,nextjs,redux,tailwind,materialui,bootstrap,html,css" alt="JavaScript, TypeScript, Next.js, Redux, Tailwind, Material UI, Bootstrap, HTML, CSS">
+### Frontend & Mobile
+<img height="60" src="https://skillicons.dev/icons?i=js,ts,nextjs,redux,tailwind,materialui,bootstrap,html,css" alt="JavaScript, TypeScript, Next.js, Redux, Tailwind, Material UI, Bootstrap, HTML, CSS">
 
-**Backend & Database**<br>
-<img src="https://skillicons.dev/icons?i=java,spring,ruby,rails" alt="Java, Spring, Ruby, Rails">
+### Backend & Database
+<img height="60" src="https://skillicons.dev/icons?i=java,spring,ruby,rails" alt="Java, Spring, Ruby, Rails">
 
-**DevOps & Languages**<br>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,github,c,cpp" alt="Docker, Kubernetes, GitHub Actions, Git, GitHub, C, C++">
+### DevOps & Languages
+<img height="60" src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,github,c,cpp" alt="Docker, Kubernetes, GitHub Actions, Git, GitHub, C, C++">
 
 ## Activity
 
